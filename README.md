@@ -12,7 +12,7 @@ A smart, compassionate period tracking mobile app built with **React Native (Exp
 
 ## 📲 Download APK
 
-**[⬇️ Download Nyssa APK](https://github.com/sweetylearner-max/Nyssa/raw/main/Nyssa-AI-Period-Tracker-Assistant.apk)**
+[![⬇️ Download Nyssa APK](https://img.shields.io/badge/Download%20APK-v1.0.0-brightgreen?style=for-the-badge&logo=android)](https://github.com/sweetylearner-max/Nyssa/releases/download/v1.0.0/Nyssa-AI-Period-Tracker-Assistant.apk)
 
 > Install directly on your Android phone — no Play Store needed!
 > Enable **"Install from unknown sources"** in your phone settings before installing.
